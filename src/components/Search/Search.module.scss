@@ -1,0 +1,14 @@
+.search {
+  padding: 10px 20px;
+  border: 1px solid #7b7b7b;
+  border-radius: 20px;
+  outline: none;
+  min-width: 300px;
+  transition: all 0.2s ease-in-out;
+
+  &:focus {
+    box-shadow: #fe5f1e 0px 0px 4px 2px;
+    border-color: #fe5f1e;
+    // width: calc(100% - 30px);
+  }
+}

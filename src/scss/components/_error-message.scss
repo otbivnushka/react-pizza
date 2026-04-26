@@ -1,0 +1,12 @@
+.error {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  &__header {
+  }
+  &__text {
+  }
+  &__footer {
+  }
+}
